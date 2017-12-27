@@ -27,3 +27,11 @@ return resolve();
 # react injection
 
 https://medium.com/dailyjs/exploiting-script-injection-flaws-in-reactjs-883fb1fe36c1
+
+# nodemon
+
+restart node app on change automagically
+
+# morgan
+
+express logging
