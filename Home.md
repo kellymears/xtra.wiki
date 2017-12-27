@@ -7,7 +7,7 @@ https://alexzywiak.github.io/best-of-both-worlds-modelling-relational-data-with-
 https://stackoverflow.com/questions/27764524/find-if-object-is-changed-in-pre-save-hook-mongoose
 https://www.npmjs.com/package/bcrypt#to-hash-a-password
 
-```bcrypt.genSalt(13, (saltError, salt) => {
+`bcrypt.genSalt(13, (saltError, salt) => {
 if (saltError) {
 console.error(saltError);
 throw new Error(saltError);
@@ -20,7 +20,7 @@ throw new Error(hashError);
 userInstance.password = hashedPassword;
 return resolve();
 });
-});```
+});`
 
 # react injection
 
