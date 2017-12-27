@@ -35,3 +35,6 @@ restart node app on change automagically
 # morgan
 
 express logging
+
+# async await
+http://thecodebarbarian.com/using-async-await-with-mocha-express-and-mongoose.html
