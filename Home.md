@@ -36,5 +36,9 @@ restart node app on change automagically
 
 express logging
 
+#eslint
+
+linting
+
 # async await
 http://thecodebarbarian.com/using-async-await-with-mocha-express-and-mongoose.html
